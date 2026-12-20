@@ -1,4 +1,4 @@
-namespace core;
+namespace image_exif_core;
 
 import std;
 

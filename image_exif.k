@@ -1,7 +1,7 @@
 namespace image_exif;
 
 import std;
-import .internal.core;
+import .internal.image_exif_core;
 
 struct ExifPacket {
     has_exif_header: bool = true,
@@ -49,9 +49,9 @@ fn read_tags(req: ExifPacket&) -> ExifTags {
         ok:          true,
         rc:          0,
         orientation: req.orientation,
-        swaps_axes:  core::orientation_swaps_axes(req.orientation),
+        swaps_axes:  image_exif_core::orientation_swaps_axes(req.orientation),
         iso:         req.iso,
-        exposure_us: core::exposure_us(req.exp_num, req.exp_den),
+        exposure_us: image_exif_core::exposure_us(req.exp_num, req.exp_den),
         focal_mm:    req.focal_num / req.focal_den,
     };
 }
