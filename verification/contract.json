@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K EXIF 拍摄标签解析器，校验 Exif\\0\\0 魔数、方向码(1..8)、有理数分母非零约束与 ISO/曝光计算。",
+  "domain": "EXIF 头标志、方向码 0..9、曝光分母 0/1000 与 ISO 组合共 40 组 EXIF 验证。",
+  "mutant": [
+    "    if req.orientation < 1 || req.orientation > 8 {",
+    "    if req.orientation < 0 || req.orientation > 8 {"
+  ]
+}
