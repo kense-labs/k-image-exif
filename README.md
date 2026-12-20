@@ -1,6 +1,6 @@
 # k-image-exif
 
-K1416 · 拍摄信息 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1416 · 拍摄信息 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K EXIF 拍摄标签解析器，校验 Exif\0\0 魔数、方向码(1..8)、有理数分母非零约束与 ISO/曝光计算。
 
@@ -11,7 +11,7 @@ K1416 · 拍摄信息 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import image_exif;`：
 
 ```sh
-k add kense-labs/k-image-exif --version "^0.1.0"
+k add kense-labs/k-image-exif --version "^0.1.1"
 k lock
 k audit
 ```
