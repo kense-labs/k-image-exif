@@ -23,7 +23,7 @@ struct ExifTags {
     focal_mm:    i64  = 0,
 }
 
-fn exif_diagnostic(rc: i64) -> const u8[:] {
+inline fn exif_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "missing_exif_header"; }
     if rc == 2 { return "invalid_orientation_tag"; }
@@ -32,7 +32,7 @@ fn exif_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn read_tags(req: ExifPacket&) -> ExifTags {
+inline fn read_tags(req: ExifPacket&) -> ExifTags {
     if !req.has_exif_header {
         return ExifTags { ok: false, rc: 1, .. };
     }
